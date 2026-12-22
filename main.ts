@@ -1,3 +1,10 @@
+// The Lantern Clock Room — hand-in program for our one-room escape game.
+// A clockmaker's study, three locks, a clue in plain sight, a keypad safe,
+// a letter dial and an inventory bar; the playable game lives in game/ and
+// the four staged renders in screenshots/. This program copies both to the
+// output directory and writes dossier.json for the judge, unchanged in
+// behaviour from the starter hand-in flow described below.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
